@@ -34,7 +34,7 @@ BODIES = [
     ("Legaluga Mobil", "product", 262, 78, 5.6),        # listed before Skill so it claims its drift arc first
     ("Skill Kütüphanesi", "bridge", 222, 62, 5.6),
     ("Legaluga Yaptırım Aynası", "bridge", 222, 236, 5.0),
-    ("Karar Kütüphanesi", "product", 262, 235, 8.4),
+    ("Karar Seçkisi", "product", 262, 235, 8.4),
     ("Legaluga UYAP Asistanı", "product", 262, 286, 5.2),
 ]
 BELT_BODIES = [  # name, rx, theta, radius
@@ -48,7 +48,7 @@ LINKS = [  # inferred data flow (judged plausible): sources -> Legaluga -> produ
     ("Yargıtay", "Legaluga"),
     ("Mevzuat ve Resmî Gazete", "Legaluga"),
     ("Legaluga", "Atıf Denetimi"),
-    ("Legaluga", "Karar Kütüphanesi"),
+    ("Legaluga", "Karar Seçkisi"),
     ("Legaluga MCP", "Yapay zekâ asistanları"),
 ]
 LIGHT_PATH = ["Yargıtay", "Legaluga", "Atıf Denetimi"]
@@ -140,7 +140,7 @@ def hero_desktop(d, out_dir):
 
     m = OrbitMap(f"{WHERE} desktop", d, 880, 210, 1.1, bodies=BODIES, belt_bodies=BELT_BODIES,
                  labels=[("sun", SUN_SIDES), ("Legaluga", ["l", "al", "bl", "a"]), ("Legaluga MCP", ["b", "br", "r"]),
-                         ("Atıf Denetimi", ["b", "bl", "br"]), ("Karar Kütüphanesi", ["a", "al", "ar"]),
+                         ("Atıf Denetimi", ["b", "bl", "br"]), ("Karar Seçkisi", ["a", "al", "ar"]),
                          ("Yargıtay", ["a", "ar", "al"]), ("Yapay zekâ asistanları", ["a", "al", "ar"])],
                  links=LINKS, light_path=LIGHT_PATH, label_size=sizes["label"], min_label=MIN_DESKTOP,
                  prefix="m", avoid=boxes, bounds=(X, 12, W - 12, H - 12), belt_n=330, seed=7)
@@ -205,7 +205,7 @@ def hero_mobile(d, out_dir):
     belt = [(n, rx, MOBILE_THETA.get(n, th), r) for n, rx, th, r in BELT_BODIES]
     m = OrbitMap(f"{WHERE} mobile", d, 300, 460, 0.94, k=0.40, bodies=bodies, belt_bodies=belt,
                  labels=[("sun", SUN_SIDES), ("Legaluga", ["l", "al", "bl"]), ("Legaluga MCP", ["a", "ar", "al", "b"]),
-                         ("Atıf Denetimi", ["b", "bl", "br"]), ("Karar Kütüphanesi", ["a", "al", "ar"])],
+                         ("Atıf Denetimi", ["b", "bl", "br"]), ("Karar Seçkisi", ["a", "al", "ar"])],
                  links=LINKS, light_path=LIGHT_PATH, label_size=sizes["label"], min_label=MIN_MOBILE,
                  prefix="n", avoid=boxes, bounds=(12, 290, W - 12, ly0 - 34), belt_n=270, seed=11)
 

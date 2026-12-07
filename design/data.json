@@ -19,9 +19,9 @@
   "caption_tr": "Işıklar verinin aktığı yönü, kesikli çizgiler yoldaki bağlantıları gösterir.",
   "caption_en": "Lights show the direction data flows; dashed lines show the connections along the way.",
   "metrics": {
-    "as_of": "17.10.2026",
-    "note_tr": "imer.app'te 17.10.2026'da görünen değerler; her rakamın kaynağı ve tarihi altında yazılı.",
-    "note_en": "Figures as shown on imer.app on 17.10.2026; each one carries its source and date.",
+    "as_of": "07.12.2026",
+    "note_tr": "imer.app'te 07.12.2026'da görünen değerler; her rakamın kaynağı ve tarihi altında yazılı.",
+    "note_en": "Figures as shown on imer.app on 07.12.2026; each one carries its source and date.",
     "items": [
       {
         "value": "11,05",
@@ -33,25 +33,25 @@
         "layer": "product"
       },
       {
-        "value": "3.057",
+        "value": "8.003",
         "unit": "",
-        "label_tr": "karar Karar Kütüphanesi'nde tam metniyle",
-        "label_en": "full-text decisions in Karar Kütüphanesi",
-        "source": "legaluga.com/kararlar, 14.10.2026",
-        "body": "Karar Kütüphanesi",
+        "label_tr": "tam metinli karar Atıf Denetimi'nin karar seçkisinde",
+        "label_en": "full-text decisions in the citation-check selection",
+        "source": "legaluga.com/atif-denetimi, 07.12.2026",
+        "body": "Karar Seçkisi",
         "layer": "product"
       },
       {
-        "value": "200+",
+        "value": "220",
         "unit": "",
-        "label_tr": "araç, rehber ve istatistik sayfası imer.av.tr'nin araç listesinde",
-        "label_en": "tools, guides and statistics pages listed on imer.av.tr",
-        "source": "imer.av.tr ana sayfası, 14.10.2026",
+        "label_tr": "araç imer.av.tr'nin araç listesinde",
+        "label_en": "tools listed on imer.av.tr",
+        "source": "imer.av.tr/araclar, 07.12.2026",
         "body": "İmer Hukuk Araçları",
         "layer": "core"
       },
       {
-        "value": "59",
+        "value": "91",
         "unit": "",
         "label_tr": "araç Legaluga MCP sunucusunda",
         "label_en": "tools on the Legaluga MCP server",
@@ -69,7 +69,7 @@
       "label_en": "Core",
       "title": "İmer Hukuk Araçları",
       "domain": "imer.av.tr",
-      "desc_tr": "200+ ücretsiz hesaplama, rehber ve belge aracı; UDF ve UYAP belge araçları.",
+      "desc_tr": "220 ücretsiz hesaplama, rehber ve belge aracı; UDF ve UYAP belge araçları.",
       "desc_en": "Free calculators, guides and UDF / UYAP document tools."
     },
     {
@@ -79,8 +79,8 @@
       "title": "Legaluga",
       "motto": "Kaynak yoksa iddia yoktur.",
       "domain": "legaluga.com",
-      "desc_tr": "Kaynağı kayıtlı karar ve mevzuat verisi, atıf doğrulama motoru, MCP sunucusu.",
-      "desc_en": "Source-recorded decision and statute data, citation-verification engine, MCP server."
+      "desc_tr": "11,05 milyon künyeyi taşıyan parmak izi havuzu, karar seçkisi, 44 emsal karar derlemesi ve MCP sunucusu.",
+      "desc_en": "Fingerprint pool of 11.05M citations, decision selection, 44 case-law compilations and MCP server."
     },
     {
       "layer": "product",
@@ -88,11 +88,12 @@
       "label_en": "Products",
       "items": [
         { "name": "Atıf Denetimi" },
-        { "name": "Karar Kütüphanesi" },
+        { "name": "Karar Seçkisi" },
+        { "name": "Karar Derlemeleri" },
         { "name": "Legaluga Araştırma" },
         { "name": "Legaluga Araçları" },
         { "name": "Legaluga UYAP Asistanı" },
-        { "name": "Legaluga UDF Editor" },
+        { "name": "Legaluga UDF Editor", "note": "geliştiriliyor" },
         { "name": "Legaluga Mobil", "note": "geliştiriliyor" }
       ]
     },
@@ -101,8 +102,8 @@
       "label_tr": "Gezegenler: köprüler",
       "label_en": "Bridges",
       "items": [
-        { "name": "Legaluga MCP" },
-        { "name": "Skill Kütüphanesi", "note": "11 Claude & Codex skill" },
+        { "name": "Legaluga MCP", "note": "91 araç" },
+        { "name": "Skill Kütüphanesi", "note": "16 Claude & Codex skill" },
         { "name": "İmer İmza Köprüsü", "note": "geliştiriliyor, kapalı beta" },
         { "name": "Legaluga Yaptırım Aynası" }
       ]
@@ -112,6 +113,7 @@
       "label_tr": "Kuşak: dış sistemler",
       "label_en": "External systems",
       "items": [
+        { "name": "Açık içtihat derlemesi" },
         { "name": "Yargıtay" },
         { "name": "Danıştay" },
         { "name": "Anayasa Mahkemesi" },
@@ -120,7 +122,7 @@
         { "name": "Bedesten" },
         { "name": "Mevzuat ve Resmî Gazete" },
         { "name": "Kurum kararları" },
-        { "name": "GİB/SPK/Borsa İstanbul" },
+        { "name": "Vergi, sermaye piyasası ve KOSGEB" },
         { "name": "UYAP" },
         { "name": "PTT ve UETS" },
         { "name": "AdaletEimza" },
